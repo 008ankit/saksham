@@ -1,0 +1,10 @@
+{
+  "placeholderImages": [
+    {
+      "id": "hero-dashboard",
+      "description": "An abstract, futuristic background with blue and purple gradients and network lines.",
+      "imageUrl": "https://picsum.photos/seed/tech-abstract/1200/800",
+      "imageHint": "abstract tech"
+    }
+  ]
+}
